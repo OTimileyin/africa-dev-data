@@ -1,4 +1,3 @@
--- community: web3africa
 -- Submitted by OTimileyin with tools/scan.py. Check each line before opening the pull request.
 -- Change Unclassified to an ecosystem from ecosystems.txt if you know it; otherwise a maintainer will.
 repadd Stellar https://github.com/kolocred-labs/kolocred-contracts
